@@ -25,24 +25,17 @@ python -m http.server 8765
 
 仓库里只放本文件夹的内容，不要把整个「学术科创部」目录推上去，否则网页不在仓库根目录。
 
+仓库已经在 https://github.com/njuyhcai-ops/nju-cs-bulletin ，Pages 从 `main` 分支的根目录发布。网页地址：
+
+https://njuyhcai-ops.github.io/nju-cs-bulletin/
+
+海报二维码可以以后换成这个地址。以后改完网页，在这个文件夹里提交并推送即可：
+
 ```powershell
-cd 网站所在路径
-git init
 git add .
-git commit -m "发布计算机学院科创快报"
+git commit -m "更新快报"
+git push
 ```
-
-在 GitHub 新建空仓库（建议名 `nju-cs-bulletin`），然后：
-
-```powershell
-git branch -M main
-git remote add origin https://github.com/你的用户名/nju-cs-bulletin.git
-git push -u origin main
-```
-
-仓库 Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)`。
-
-地址类似 `https://你的用户名.github.io/nju-cs-bulletin/`。海报二维码可以以后换成这个地址。
 
 没接数据库时，这个地址已经能当公开总表用。数据来自 `data/activities.json`。
 
