@@ -1,0 +1,515 @@
+{
+  "title": "计算机学院相关近期科创活动总表",
+  "org": "南京大学计算机学院学生会学术科创部",
+  "importedOn": "2026-11-26",
+  "source": "由第一期、第二期腾讯文档总表整理。第二期是累计总表，正文以第二期为准。",
+  "fixes": [
+    "第二期总表里，「无偿献血」一行的亮点写的是迎新晚会彩排和正式演出，已改挂到「迎新晚会工作人员招募」。"
+  ],
+  "activities": [
+    {
+      "id": "act-01",
+      "seq": 1,
+      "title": "南京大学第十六届职业规划大赛计算机学院初赛",
+      "organizer": "",
+      "tags": [
+        "科创竞赛"
+      ],
+      "audience": "计算机学院全日制在校本科生、研究生，具体参赛范围见各赛道要求。每名选手限报一个赛道；往届国赛总决赛金奖、银奖选手不得再次报名原赛道。",
+      "start": "未知",
+      "end": "未知",
+      "deadline": "2026年10月24日（周六）23:59",
+      "place": "未知",
+      "signup": "https://zgs.chsi.com.cn\n相关材料打包提交到指定邮箱：251220014@smail.nju.edu.cn，压缩包命名为“姓名+本/硕/博+年级+成长赛道/就业赛道”。",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzAwMTExODkzMQ%3D%3D&mid=2650663332&idx=1&sn=1f0281e4a0518ac6ff773ff52bfa15ce&chksm=830771ceb7ca50e4544fb2d09f1534b51711edea7e8d1a7c2ae78da0a8b334fff9d2e5e29bd6&forbs=1&scene=126&subscene=91&sessionid=1792750514&flutter_pos=0&clicktime=1792750517&enterid=1792750517&finder_biz_enter_id=5&jumppath=1102_1792750442454%2C1102_1792750442473%2C1001_1792750487325%2C50094_1792750514542&jumppathdepth=4&ascene=56&fasttmpl_type=0&fasttmpl_fullversion=8488058-zh_CN-zip&fasttmpl_flag=0&realreporttime=1792750517089&devicetype=android-31&version=28004f35&nettype=cmnet&lang=zh_CN&session_us=gh_8af41ee399b8&countrycode=CN&exportkey=n_ChQIAhIQfX6dDIOIk2AsANeGYP5tcBLcAQIE97dBBAEAAAAAAEoOAEo7pK0AAAAOpnltbLcz9gKNyK89dVj0qmYt1ql%2BQg3jkXwOtlMrySO9jkdT4OjmB3aNJumJD43SofBXhAZE%2BPyO07SdYIFrWx%2FYO7wQ0fbIeH%2BYoaLlYpZzQLt5xhqNsA7QvPk3khWpRTCSSj34ecphUNY8O%2Fjqo9xWENWUJf4bJAW%2FJ24v%2BO%2FU0tSZxvHzQTU4%2BoCppmh1KWs1Wh79YPO%2BdwhgDIoLRftIeNAAeaJLbTbIrsedJM%2FSbt01B87U3dB5FhVqNeO2dv6QQsI%3D&pass_ticket=FbgoQewi1Eb%2BOh1lM8UL6LEAA1rQzV6iH233gxlfK4dJOgM2%2FCv5lsG76L6MSPg1vAdET2%2Bku8wdpcMAOnlodw%3D%3D&wx_header=3",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-02",
+      "seq": 2,
+      "title": "Jump Trading 技术开发交流晚宴北京场",
+      "organizer": "",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "STEM 背景在校学生",
+      "start": "10.30 18:00",
+      "end": "10.30 20:00",
+      "deadline": "10.25 23:59",
+      "place": "北京",
+      "signup": "原文二维码",
+      "sourceUrl": "https://mp.weixin.qq.com/s/dF6Og649QRrQPnrqkyXNfA?scene=1&click_id=9",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-03",
+      "seq": 3,
+      "title": "宇树科技 2027 届秋季校园招聘宣讲会",
+      "organizer": "",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "2027届毕业生",
+      "start": "10月28日（周三）16:30",
+      "end": "10月28日（周三）18:00",
+      "deadline": "无",
+      "place": "仙林校区十食堂三楼就业中心 301 大会议室",
+      "signup": "简历投递",
+      "sourceUrl": "https://job.nju.edu.cn/career/specifics/633262737018851330",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-04",
+      "seq": 4,
+      "title": "2026年下半年全国大学英语四、六级考试（CET）",
+      "organizer": "教育部教育考试院",
+      "tags": [
+        "考试认证"
+      ],
+      "audience": "南大在校生（本科、研究生、成教），且满足相应的课程修读或成绩要求。",
+      "start": "口试 2026年11月21日-22日；笔试 2026年12月12日（四级9:00-11:20，六级15:00-17:25）",
+      "end": "见上",
+      "deadline": "2026年9月22日17:00（已截至）",
+      "place": "笔试考场详见准考证；口试仅限仙林校区、苏州校区。",
+      "signup": "登录CET全国网上报名系统 http://cet-bm.neea.edu.cn 完成注册、报名及缴费。",
+      "sourceUrl": "https://jw.nju.edu.cn/e1/0a/c26263a844042/page.htm",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 5,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-05",
+      "seq": 5,
+      "title": "首届“韬”智能杯EDA创新大赛",
+      "organizer": "南京大学人工智能学院、全球校园人工智能算法精英大赛（华为技术有限公司支持）",
+      "tags": [
+        "科创竞赛"
+      ],
+      "audience": "全国高校和科研机构在读本科生、研究生，支持跨校组队",
+      "start": "已启动",
+      "end": "以官网赛程为准",
+      "deadline": "2026年11月20日 20:00（含初赛作品提交）",
+      "place": "线上，官网 https://www.aicomp.cn/notice/notice-3/5484.html",
+      "signup": "通过大赛官网报名，免收报名费",
+      "sourceUrl": "https://ai.nju.edu.cn/e9/b0/c17810a846256/page.htm",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 5,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-06",
+      "seq": 6,
+      "title": "第十八届蓝桥杯全国大学生软件和信息技术大赛",
+      "organizer": "蓝桥杯全国大学生软件和信息技术大赛组委会（指导单位：中国软件行业协会）",
+      "tags": [
+        "科创竞赛"
+      ],
+      "audience": "具有正式全日制学籍的本科生、研究生（以报名时状态为准）",
+      "start": "2026年10月8日 10:00（报名及作品提交已开放）",
+      "end": "省赛/全国选拔赛预计2027年4月（以官方赛程为准）",
+      "deadline": "2027年4月26日 14:00（软件赛等部分赛道截止更早，需留意官网细分通知）",
+      "place": "线上报名 + 线下赛点，官网 https://dasai.lanqiao.cn",
+      "signup": "登录蓝桥杯大赛官网 dasai.lanqiao.cn 在线报名，以团队形式参赛（1—3人，不允许跨校组队）",
+      "sourceUrl": "https://dasai.lanqiao.cn",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-07",
+      "seq": 7,
+      "title": "南京大学2027年大学生创新训练计划项目",
+      "organizer": "南京大学",
+      "tags": [
+        "科研招募"
+      ],
+      "audience": "项目负责人限二至四年级（五年制专业为二至五年级）学生，一年级学生可作为项目成员",
+      "start": "2027年1月",
+      "end": "一年期：2027年12月 两年期：2028年12月",
+      "deadline": "11月18日24时",
+      "place": "http://desktop.nju.edu.cn",
+      "signup": "http://desktop.nju.edu.cn",
+      "sourceUrl": "https://desktop.nju.edu.cn/CXCY/NJU/NoticeBulletin/Detail/ea0a1b0b-1106-499b-ac8f-29c3fff84acc",
+      "highlight": "",
+      "collector": "陶玉兴",
+      "importance": 5,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-08",
+      "seq": 8,
+      "title": "第44次CCF计算机软件能力认证（CSP）",
+      "organizer": "中国计算机学会（CCF）",
+      "tags": [
+        "考试认证"
+      ],
+      "audience": "全国高校在校生，计算机、软件等相关专业学生为主，也向业界人士开放",
+      "start": "2026年12月13日（周日）13:30",
+      "end": "2026年12月13日 17:30",
+      "deadline": "尚未公布，按照惯例十一月初就可以报名",
+      "place": "线下机考，本校学生可选择南大考点",
+      "signup": "登录CSP官网 cspro.org，注册个人账户后进入报名系统，选择“第44次CCF CSP认证”及对应考点完成报名缴费。",
+      "sourceUrl": "cspro.org",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-09",
+      "seq": 9,
+      "title": "南京大学计算机学院2026年校园无偿献血活动",
+      "organizer": "南京大学医院、南京红十字血液中心",
+      "tags": [
+        "日常活动"
+      ],
+      "audience": "南京大学计算机学院符合献血条件的师生",
+      "start": "2026年10月29日 9:00",
+      "end": "2026年10月30日 16:00",
+      "deadline": "问卷目前开放中，建议尽早填写",
+      "place": "仙林校区：敬文学生活动中心一楼多功能厅\n鼓楼校区：逸夫馆报告厅",
+      "signup": "通过问卷星链接填写报名信息：https://v.wjx.cn/vm/O6tcG8Z.aspx#",
+      "sourceUrl": "https://hospital.nju.edu.cn/xwgg/ggtz/20261027/i427450.html",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-10",
+      "seq": 10,
+      "title": "2026中国国际大学生创新大赛（国创赛）志愿者招募",
+      "organizer": "南京大学",
+      "tags": [
+        "志愿公益"
+      ],
+      "audience": "全体同学",
+      "start": "国赛阶段约为2026年11月底，12月初",
+      "end": "随国赛赛程结束",
+      "deadline": "扫描推文内二维码，填写个人信息、空闲时间及意向组别后提交。",
+      "place": "南京大学校内",
+      "signup": "通过官方发布的报名二维码填写信息，此前已报名的同学也需扫码确认或更新信息",
+      "sourceUrl": "https://mp.weixin.qq.com/s/uVyd_QhTwkZTlDMjgkzzwg",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-11",
+      "seq": 11,
+      "title": "2026年“校园苏州日”全国秋招·南京大学专场",
+      "organizer": "苏州市委人才办、南京大学学生就业指导中心",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "南京大学全体应届毕业生（2027届为主），专业不限",
+      "start": "2026年11月3日",
+      "end": "2026年11月3日",
+      "deadline": "无需提前报名",
+      "place": "南京大学校内",
+      "signup": "无需提前报名",
+      "sourceUrl": "https://mp.weixin.qq.com/s/i8dtcSk2MeQv-Zm4O2JOyA",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 2,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-12",
+      "seq": 12,
+      "title": "Optiver 暑期实习生项目",
+      "organizer": "澳帝桦（Optiver）",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "2028年或之后毕业的在校学生",
+      "start": "暑期（为期8周，具体起止日期以官方通知为准）",
+      "end": "实习为期8周，具体结束日期以官方通知为准",
+      "deadline": "未给出具体截止日期，建议尽快申请",
+      "place": "未明确",
+      "signup": "见原文海报",
+      "sourceUrl": "https://mp.weixin.qq.com/s/jC_3kvglVLhI7sVRcw9jNg",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 1,
+      "archived": false
+    },
+    {
+      "id": "act-13",
+      "seq": 13,
+      "title": "首届“苏创助跑”人工智能OPC人才创新创业大赛南京市选拔赛",
+      "organizer": "南京人社（南京市人力资源和社会保障局）",
+      "tags": [
+        "科创竞赛"
+      ],
+      "audience": "年满16周岁的创新创业者均可报名。重点征集AI驱动、单人主导、轻量运营、权属清晰、无知识产权纠纷、具备市场前景的OPC项目",
+      "start": "报名即日起开始",
+      "end": "南京市选拔赛：2026年11月15日前  江苏省总决赛：2026年11月23日-24日",
+      "deadline": "2026年11月5日12:00",
+      "place": "南京市选拔赛具体时间、地点及路演安排将在报名结束后另行通知",
+      "signup": "扫描原文中的二维码，按要求填写信息完成报名",
+      "sourceUrl": "https://mp.weixin.qq.com/s/3WOWmWzvzec8EeGo3SIxHg",
+      "highlight": "",
+      "collector": "蔡易航",
+      "importance": 2,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-14",
+      "seq": 14,
+      "title": "计算机学院2026年迎新晚会工作人员招募",
+      "organizer": "南京大学计算机学院",
+      "tags": [
+        "志愿公益"
+      ],
+      "audience": "计算机学院全体同学",
+      "start": "2026年12月11日（第一次彩排）",
+      "end": "2026年12月18日晚（正式演出）",
+      "deadline": "报满即止",
+      "place": "彩排及演出地点以筹备组后续通知为准",
+      "signup": "文档链接：计算机学院2026迎新晚会工作人员招募",
+      "sourceUrl": "各年级群",
+      "highlight": "学院最重要的文体活动之一，提供丰富志愿时长。12.11、12.17、12.18共三次彩排（需尽可能到场），17日、18日可视情况开具课程请假条，正式演出必须在场。",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-15",
+      "seq": 15,
+      "title": "2027年“南星梦想计划”报名",
+      "organizer": "南京大学",
+      "tags": [
+        "志愿公益"
+      ],
+      "audience": "南京大学全体学生",
+      "start": "已启动",
+      "end": "未知",
+      "deadline": "2026年11月20日24：00",
+      "place": "https://mp.weixin.qq.com/s/g3wI15fNhiPjj7GYTq4f7w",
+      "signup": "https://mp.weixin.qq.com/s/g3wI15fNhiPjj7GYTq4f7w",
+      "sourceUrl": "https://mp.weixin.qq.com/s/g3wI15fNhiPjj7GYTq4f7w",
+      "highlight": "",
+      "collector": "方逸轩",
+      "importance": 3,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-16",
+      "seq": 16,
+      "title": "从选题到成稿：AI赋能科研全流程提效",
+      "organizer": "",
+      "tags": [
+        "讲座沙龙"
+      ],
+      "audience": "南京大学全体学生",
+      "start": "2026年11月19日（周四）18:30",
+      "end": "2026年11月19日（周四）19:30",
+      "deadline": "无需报名",
+      "place": "线下地点：南京大学仙林校区图书馆124教室\n线上链接：腾讯会议（客户端）> SSO登录会议号：167-587-465",
+      "signup": "无需报名",
+      "sourceUrl": "https://mp.weixin.qq.com/s/ugu6UFoaxnxlN3fVIZ-Adg",
+      "highlight": "",
+      "collector": "方逸轩",
+      "importance": 2,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-17",
+      "seq": 17,
+      "title": "南京大学 2026 年秋季文科、理科专场招聘双选会",
+      "organizer": "南京大学（未明确具体部门）",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "南京大学文理科毕业生",
+      "start": "2026.11.14 09:00",
+      "end": "2026.11.14 16:30",
+      "deadline": "未给出截止日期",
+      "place": "文科专场 仙林校区新闻传播学院一楼大厅（09:00-12:00）；理科专场 仙林校区现代工程与应用科学学院四楼（13:30-16:30）",
+      "signup": "https://mp.weixin.qq.com/s/PlaBnEY_-_yJJ9KVnxZQkQ",
+      "sourceUrl": "无",
+      "highlight": "秋季分文、理两专场线下双选，文科于新传院一楼大厅、理科于现工院四楼举行，面向本校文理科毕业生对接岗位。",
+      "collector": "陶玉兴",
+      "importance": 5,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-18",
+      "seq": 18,
+      "title": "2024 级、2025 级硕士研究生硕博连读资格遴选工作通知",
+      "organizer": "南京大学",
+      "tags": [
+        "科研招募"
+      ],
+      "audience": "2024 级、2025 级硕士研究生",
+      "start": "2026.11.13",
+      "end": "2026.11.27",
+      "deadline": "2026.11.27",
+      "place": "线上，网上办事服务大厅“硕博连读管理”应用模块",
+      "signup": "登录网上办事服务大厅“硕博连读管理”应用模块申请，详见 https://mp.weixin.qq.com/s/yQlrGoLDi0oxtfMj0NkXZA",
+      "sourceUrl": "无",
+      "highlight": "面向 2024、2025 级硕士研究生开放硕博连读资格遴选，系统 11 月 13 日至 27 日开放，经网上办事大厅对应模块提交申请。",
+      "collector": "陶玉兴",
+      "importance": 5,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-19",
+      "seq": 19,
+      "title": "2026 年第三届具身智能论坛",
+      "organizer": "无",
+      "tags": [
+        "讲座沙龙"
+      ],
+      "audience": "校内师生及相关研究者（未明确）",
+      "start": "2026.11.14 08:30",
+      "end": "未明确",
+      "deadline": "无需报名",
+      "place": "江苏省苏州市",
+      "signup": "详见 https://mp.weixin.qq.com/s/-E50vH2MHm2BbCAWyzkJyg",
+      "sourceUrl": "无",
+      "highlight": "第三届具身智能论坛在苏州举行，哈尔滨工业大学高会军教授参与报告，聚焦具身智能技术前沿。",
+      "collector": "陶玉兴",
+      "importance": 1,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-20",
+      "seq": 20,
+      "title": "从人工智能中见“人”见“智”",
+      "organizer": "南京大学信息管理学院",
+      "tags": [
+        "讲座沙龙"
+      ],
+      "audience": "新生及校内师生（未明确）",
+      "start": "2026.11.16 12:15",
+      "end": "未明确",
+      "deadline": "无需报名",
+      "place": "鼓楼校区统战部附楼活动室",
+      "signup": "详见 https://mp.weixin.qq.com/s/3mSDnDitZsQNhUGGg5Cp4A",
+      "sourceUrl": "无",
+      "highlight": "信管学院院长、教授裴雷主讲，面向新生，探讨人工智能语境下对人与智能的认识。",
+      "collector": "陶玉兴",
+      "importance": 1,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-21",
+      "seq": 21,
+      "title": "香港中文大学（深圳）2027Fall 人工智能理学硕士宣讲会",
+      "organizer": "香港中文大学（深圳）",
+      "tags": [
+        "讲座沙龙"
+      ],
+      "audience": "有升学意向的本科生",
+      "start": "2026-11-17 18:00",
+      "end": "2026-11-17 19:59",
+      "deadline": "无需报名",
+      "place": "十食堂三楼就业中心307",
+      "signup": "无需",
+      "sourceUrl": "https://job.nju.edu.cn/career/specifics/643380998490296321",
+      "highlight": "介绍港中深2027年秋季入学的人工智能理学硕士项目。提供项目宣讲、申请政策答疑，适合有意向赴港深造AI方向的计算机及相关专业学生关注。",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-22",
+      "seq": 22,
+      "title": "字节校园开放麦",
+      "organizer": "字节跳动",
+      "tags": [
+        "企业招聘"
+      ],
+      "audience": "2027届应届毕业生",
+      "start": "2026-11-17 18:00",
+      "end": "2026-11-17 21:00",
+      "deadline": "无需",
+      "place": "就业中心303报告厅",
+      "signup": "无需",
+      "sourceUrl": "https://job.nju.edu.cn/career/specifics/635065104240480257",
+      "highlight": "字节2027校招全年开放投递，共4次投递机会，算法类岗位需求较去年增加，大模型应用方向机会较多。",
+      "collector": "蔡易航",
+      "importance": 3,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-23",
+      "seq": 23,
+      "title": "第44次CCF计算机软件能力认证（南京大学考点）",
+      "organizer": "中国计算机学会（CCF）",
+      "tags": [
+        "考试认证"
+      ],
+      "audience": "南京大学在校生",
+      "start": "2026-12-13 13:30",
+      "end": "2026-12-13 17:30",
+      "deadline": "2026-12-06 23:59",
+      "place": "南京大学鼓楼校区蒙民伟楼608机房",
+      "signup": "登录CSP官网（cspro.org）报名，南京大学专属团报码：wdkua1。报名后务必加入QQ群：450150492。",
+      "sourceUrl": "无",
+      "highlight": "计算机学院与软件学院前20名报名学生可获200元考试费补贴（缺考或0分不补）。需自行申请电子发票，考后发送至njuwuclass@163.com。",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 2,
+      "archived": false
+    },
+    {
+      "id": "act-24",
+      "seq": 24,
+      "title": "2026年秋季学期本科生成果填报（竞赛成果与科创成果）",
+      "organizer": "南京大学本科生院",
+      "tags": [
+        "日常活动"
+      ],
+      "audience": "南京大学2023级-2026级所有在校本科学生",
+      "start": "通知发布日（2026年11月5日）起系统持续开放",
+      "end": "2027年2月28日 24:00",
+      "deadline": "2027年2月28日 24:00",
+      "place": "五育系统（https://ndwy.nju.edu.cn/），需在校园网环境下登录，校外需先连接VPN",
+      "signup": "登录五育系统，在对应模块填报竞赛成果或科创成果，审核通过后记入“敦行成绩单”",
+      "sourceUrl": "https://jw.nju.edu.cn/f0/7e/c26263a847998/page.htm",
+      "highlight": "成果取得日期为2026年1月1日以来，此前未填报的可补报。竞赛成果限省级及以上经学校认定的竞赛；中国国际大学生创新大赛、“挑战杯”、“创青春”、全国大学生数学建模竞赛由学校统一录入，无需个人填报。科创成果涵盖论文、专利、科创项目、职业资格证书等。填报内容可作为“一二课堂融通”学分转换依据（累计不超过4学分），请务必重视并及时填报。",
+      "collector": "蔡易航",
+      "importance": 4,
+      "sinceIssue": 2,
+      "archived": false
+    }
+  ]
+}

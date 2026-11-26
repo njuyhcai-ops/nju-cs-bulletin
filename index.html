@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>计算机学院科创快报</title>
+  <meta name="description" content="南京大学计算机学院近期科创竞赛、招聘、科研、讲座与截止日期。学生会学术科创部整理，公开阅读。">
+  <meta name="theme-color" content="#0e2347">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">跳到内容</a>
+  <header class="mast">
+    <div class="wrap">
+      <p class="kicker">南京大学计算机学院学生会学术科创部</p>
+      <h1>计算机学院科创快报</h1>
+      <p class="mast-sub">给本院同学的近期活动与截止日期</p>
+      <p id="today-line">公开总表</p>
+    </div>
+  </header>
+  <nav class="nav" aria-label="页面">
+    <div class="wrap nav-inner" id="nav">
+      <a href="#/" data-route="home">快报</a>
+      <a href="#/table" data-route="table">总表</a>
+      <a href="#/submit" data-route="submit">投稿</a>
+      <a href="#/mine" data-route="mine">我的<span class="badge" id="badge-mine" hidden></span></a>
+      <a href="#/admin" data-route="admin">审核<span class="badge" id="badge-admin" hidden></span></a>
+      <a href="#/about" data-route="about">说明</a>
+      <span class="nav-spacer"></span>
+      <a href="#/login" data-route="login" id="nav-login">登录</a>
+      <button type="button" id="nav-logout" class="ghost" hidden>退出</button>
+    </div>
+  </nav>
+  <noscript><p class="banner warn wrap">需要打开 JavaScript 才能看这张总表。</p></noscript>
+  <div id="flash" class="wrap"></div>
+  <main id="app" class="wrap" tabindex="-1"></main>
+  <footer class="footer wrap">
+    <p>南京大学计算机学院学生会学术科创部 · 总表公开阅读，投稿经审核后收录。</p>
+    <p><a href="#/maintain">站点维护</a></p>
+  </footer>
+  <dialog id="editor"></dialog>
+  <dialog id="rejector"></dialog>
+  <script src="js/config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
